@@ -1,5 +1,3 @@
-# BukkitTemplate WIKI
-
 > 本WIKI将详细介绍BukkitTemplate的每一部分，以帮助您详细了解项目
 
 ## 项目结构
